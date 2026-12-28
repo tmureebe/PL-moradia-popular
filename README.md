@@ -1,43 +1,43 @@
-# Modelo de proposição legislativa cidadã
+# Subvenção direta à família para moradia popular
 
-A [**Engenharia Legislativa Aberta**](https://tmureebe.github.io/catalogo-legislativo-brasil/) é uma iniciativa cidadã para escrever, discutir e aperfeiçoar propostas legislativas em público. Qualquer pessoa ou grupo pode usar este modelo para publicar uma **minuta** (uma versão preliminar do texto legislativo) e convidar outras pessoas a revisá-la.
+Altera a Lei nº 14.620, de 13 de julho de 2023, para que o apoio da União à moradia em áreas urbanas seja concedido diretamente à família, como subvenção à compra ou à construção de imóvel de sua escolha, e para restringir a contratação de novos conjuntos habitacionais.
 
-Você mantém **uma proposta por repositório** na sua conta do GitHub. Ali ficam o texto, o histórico das versões e as discussões. Você decide quais sugestões incorporar.
+| Campo | Informação |
+| --- | --- |
+| Autoria | [Thiago M Carrijo](https://github.com/tmureebe) |
+| Tema | Habitação |
+| Tipo | Projeto de lei |
+| Esfera | Federal |
+| Situação | Rascunho |
+| Localidade | Brasil (âmbito nacional) |
 
-Para que os leitores encontrem propostas de diferentes autores em uma só busca, o **Catálogo Legislativo Brasil** reúne as fichas das minutas e aponta para o texto integral em cada repositório. A participação no catálogo é opcional.
+## Por que esta proposta foi criada
 
-**[Criar minha primeira proposta pelo navegador](docs/guia.md)** · [Pesquisar propostas no catálogo](https://tmureebe.github.io/catalogo-legislativo-brasil/#consulta)
+Quando o governo contrata um conjunto habitacional, a família não escolhe onde vai morar. O Ipea avaliou os conjuntos financiados pelo Fundo de Arrendamento Residencial nas vinte cidades mais populosas do País. Em apenas quatro delas, o acesso a empregos a partir dos conjuntos era igual ou melhor que o das favelas da mesma cidade.
 
-## Como a colaboração funciona na prática
+A proposta transfere essa decisão para a família. Em vez de contratar conjuntos nas cidades, a União complementa a compra ou a construção do imóvel que a própria família escolher.
 
-Na [minuta de exemplo](texto.md), o art. 1º propõe que o município divulgue os horários e serviços das bibliotecas públicas. Imagine que uma moradora queira saber onde consultar essas informações.
+## O que a proposta prevê
 
-- Em **Issues**, ela pode abrir uma discussão sobre os canais de divulgação.
-- Em uma **pull request**, pode sugerir que o artigo especifique “no site da prefeitura e na entrada de cada biblioteca”. Se a sugestão for aceita, qualquer pessoa poderá comparar a nova redação com a anterior no histórico.
-- Com **Fork**, ela pode criar uma cópia vinculada à original e desenvolver uma alternativa. Essa versão também pode ter uma entrada própria no catálogo.
+- **Subvenção direta.** A família das Faixas Urbano 1 e 2 recebe um complemento ao financiamento para comprar imóvel novo, usado ou requalificado, ou para construir em terreno próprio.
+- **Mesma tabela para todos.** O valor diminui de forma contínua conforme a renda aumenta e nunca paga o imóvel inteiro.
+- **Apoio ao aluguel.** A família da Faixa Urbano 1 que tiver o crédito recusado por falta de renda pode receber apoio ao aluguel.
+- **Fim de novos conjuntos subsidiados nas cidades.** A regra vale também para a modalidade por entidades. As exceções são calamidade e reassentamento, quando faltarem imóveis na localidade. As obras já contratadas serão concluídas.
+- **Comparação de custos.** Onde a União ainda construir, terá de comparar localizações pelo custo de trinta anos, incluídos os serviços públicos, o transporte e o tempo dos moradores.
+- **Avaliação pública.** Os resultados serão publicados por Município, e a desocupação, os preços e a localização serão avaliados por instituição independente.
 
-## Como publicar sua proposta
+## Texto e participação
 
-1. Selecione **Use this template → Create a new repository** e crie um repositório público na sua conta.
-2. Na sua cópia, substitua o exemplo em [`texto.md`](texto.md) pelo título, pelos artigos e pela justificação da sua proposta.
-3. No [gerador de fichas](https://tmureebe.github.io/catalogo-legislativo-brasil/gerador.html), preencha ou importe o título, a ementa (resumo da medida), a autoria, o tema, o tipo, a esfera e a situação. Substitua a ficha de exemplo em [`proposicao.json`](proposicao.json) pela ficha gerada, mantendo o arquivo ao lado de `texto.md` na raiz do repositório.
-4. Use [`README.modelo.md`](README.modelo.md) para substituir este `README.md` por uma apresentação do problema e das medidas que você propõe.
-5. Confira a validação em **Actions → Validar proposição**. Para participar do catálogo, adicione o tópico `proposicao-legislativa-br` em **About → Topics**.
+- [Leia o texto integral e a justificação](texto.md).
+- [Baixe a versão integral em PDF](texto.pdf).
+- [Consulte a ficha da proposição](proposicao.json).
+- Use a aba **Issues** para comentar ou perguntar. Para sugerir uma redação, envie uma **Pull request**.
 
-O [guia ilustrado](docs/guia.md) detalha cada etapa. Cada *commit* registra uma versão que você pode consultar em **History**.
+Esta é uma minuta cidadã em fase de rascunho. Antes da apresentação formal, falta estimar o impacto orçamentário, verificar a lei de diretrizes orçamentárias aplicável, pesquisar projetos semelhantes no Senado Federal e submeter o texto à revisão de uma consultoria legislativa.
 
-## Como o catálogo reúne as propostas
+Esta minuta integra a iniciativa [Engenharia Legislativa Aberta](https://tmureebe.github.io/catalogo-legislativo-brasil/).
 
-O catálogo procura periodicamente repositórios públicos com o tópico e verifica os arquivos segundo [critérios técnicos públicos](https://tmureebe.github.io/catalogo-legislativo-brasil/criterios.html), sem avaliar o mérito político da proposta. Após a indexação pelo GitHub e a coleta, a ficha pode ser encontrada por tema, tipo, esfera, autoria e situação. O resultado leva à versão exata do texto consultada no seu repositório.
+## Licença
 
-Para sair do catálogo, remova o tópico. A mudança aparece após a atualização do índice e o texto continua no seu repositório. O [código do catálogo](https://github.com/tmureebe/catalogo-legislativo-brasil) é aberto, o que permite criar catálogos independentes a partir das mesmas propostas.
-
-**A inclusão no catálogo não inicia a tramitação legislativa.** A autoria e a situação são autodeclaradas. A apresentação formal da proposta segue as regras da casa legislativa competente.
-
-## Validação e licença
-
-O arquivo [`schema.json`](schema.json) define os campos e valores aceitos na versão 1 da ficha. Compare a [ficha do projeto de lei sobre bibliotecas](proposicao.json) com a [ficha de uma proposta de emenda à Constituição (PEC)](docs/exemplo-pec.json). O validador também aceita a denominação “Proposta de emenda” usada nas fichas antigas de PEC.
-
-Para executar a mesma verificação do GitHub Actions no seu computador, rode `python3 validar.py` na pasta do repositório.
-
-O material do modelo usa a licença [Apache 2.0](LICENSE). Ao criar sua própria proposição, identifique a licença que deseja aplicar ao seu texto.
+- **Textos:** A minuta, sua justificação e este README estão sob a licença [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](LICENSE-CC-BY-4.0.txt). Você pode copiar, divulgar e adaptar, inclusive para apresentar a proposta, desde que cite a autoria (Thiago M Carrijo), inclua o link para a licença e indique se fez mudanças.
+- **Código e modelo:** O modelo do repositório e sua infraestrutura (código, esquema, guia de uso e exemplos) seguem a licença [Apache 2.0](LICENSE).
